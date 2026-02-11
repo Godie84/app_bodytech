@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "575196200061",
+    "project_id": "appbodytech-35654",
+    "storage_bucket": "appbodytech-35654.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575196200061:android:2afe404460f4a883a10514",
+        "android_client_info": {
+          "package_name": "com.bodytech.pokemon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyztLO0lDbOA-P-ZVxZ9K-jq9nmoAKhwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

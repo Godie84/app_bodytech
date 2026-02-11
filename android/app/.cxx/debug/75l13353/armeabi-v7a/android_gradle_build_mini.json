@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "C:\\Users\\diego\\dev\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\diego\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\diego\\Documentos\\ProjectsFlutter\\pokemon_app\\android\\app\\.cxx\\debug\\75l13353\\armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\diego\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\diego\\Documentos\\ProjectsFlutter\\pokemon_app\\android\\app\\.cxx\\debug\\75l13353\\armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

@@ -1,0 +1,2 @@
+C:/Users/diego/Documentos/ProjectsFlutter/pokemon_app/android/app/.cxx/release/q1c6g293/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/diego/Documentos/ProjectsFlutter/pokemon_app/android/app/.cxx/release/q1c6g293/armeabi-v7a/CMakeFiles/rebuild_cache.dir
